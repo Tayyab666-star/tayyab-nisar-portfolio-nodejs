@@ -1,0 +1,1 @@
+{"description":"AI automation consultant and SaaS builder portfolio for EU and US businesses","engines":{"node":">=20"},"license":"MIT","main":"server.js","name":"tayyab-nisar-portfolio","scripts":{"check":"node --check server.js && node --check public/app.js","dev":"node --watch server.js","start":"node server.js"},"type":"module","version":"2.0.0"}
